@@ -1,0 +1,10 @@
+name = "rocket-api-worker"
+main = "worker.js"
+compatibility_date = "2026-12-09"
+
+[vars]
+ADMIN_PASSWORD = "sohag11@@"
+
+[[kv_namespaces]]
+binding = "API_KV"
+id = "015f8f15a2e240238e66d371b239f8af"
